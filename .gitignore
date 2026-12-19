@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vercel/
+.env
+.env.*
+.DS_Store
+*.log
+design-qa.md
+AGENTS.md
+LEEME-FTP.txt

@@ -1,0 +1,7 @@
+@font-face{font-family:Inter;src:url(../am/inter.woff2) format('woff2');font-display:swap;font-weight:100 900}
+body{font-family:Inter,Arial,sans-serif;background:#faf3eb;color:#221f1b;max-width:44rem;margin:auto;padding:clamp(1.5rem,6vw,5rem) 6vw;line-height:1.68;font-size:clamp(1rem,2vw,1.2rem)}
+header{display:flex;align-items:center;gap:1rem;margin-bottom:4rem}
+header img{width:3.5rem}a{color:inherit;text-underline-offset:.23em}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.03;letter-spacing:-.06em;text-wrap:balance}
+article img{max-width:100%;height:auto;display:block;margin:2rem auto;border-radius:1rem}
+footer{margin:3rem 0;border-top:1px solid #221f1b55;padding-top:1rem}
